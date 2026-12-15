@@ -155,15 +155,15 @@ footer{background:var(--ink);color:#b9c8d9;text-align:center;padding:22px 20px;f
     <p class="sub">Ceritakan kebutuhan Anda, kami balas secepatnya.</p>
     <dl>
       <dt>Alamat</dt><dd>Jl. Merdeka No. 10, Sukabumi, Jawa Barat</dd>
-      <dt>Telepon</dt><dd>0266-123456</dd>
-      <dt>Email</dt><dd>info@majubersama.co.id</dd>
+      <dt>Telepon</dt><dd>088994470163</dd>
+      <dt>Email</dt><dd>ahmadroblox90@gmail.com</dd>
       <dt>Website</dt><dd>www.majubersama.co.id</dd>
     </dl>
     <form class="form" id="formPesan">
       <label for="nama">Nama</label>
       <input id="nama" name="nama" type="text" placeholder="Nama lengkap" required>
       <label for="kontak">Email / Kontak</label>
-      <input id="kontak" name="kontak" type="text" placeholder="nama@email.com atau no. WA" required>
+      <input id="kontak" name="kontak" type="text" placeholder="nama e-mail kamu @gmail.com atau nomor telepon kamu" required>
       <label for="pesan">Pesan</label>
       <textarea id="pesan" name="pesan" rows="4" placeholder="Contoh: saya ingin dibuatkan website untuk toko saya" required></textarea>
       <button type="submit">Kirim Pesan</button>
@@ -175,7 +175,7 @@ footer{background:var(--ink);color:#b9c8d9;text-align:center;padding:22px 20px;f
 <footer>© 2026 PT Maju Bersama. Semua hak dilindungi.</footer>
 <script>
 // Ganti dengan alamat Gmail tujuan pesan
-const EMAIL_TUJUAN = "emailkamu@gmail.com";
+const EMAIL_TUJUAN = "ahmadroblox90@gmail.com";
 
 document.getElementById("formPesan").addEventListener("submit", function (e) {
   e.preventDefault();
@@ -188,6 +188,8 @@ document.getElementById("formPesan").addEventListener("submit", function (e) {
     "&body=" + encodeURIComponent(isi);
   window.open(url, "_blank", "noopener");
 });
+const SUPABASE_URL = "https://PROJECT_ID.supabase.co";
+const SUPABASE_ANON_KEY = "ISI_ANON_KEY_DI_SINI";
 </script>
 </body>
 </html>

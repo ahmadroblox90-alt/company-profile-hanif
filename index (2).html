@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PT Maju Bersama – Company Profile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f3f5f7; --white:#fff; --ink:#10263a; --muted:#51647a; --blue:#2f5bea; --sky:#dfe8fb; --line:#d5dce5;
+  --font:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--paper);color:var(--ink);font-family:var(--font);line-height:1.65;font-size:16px}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+header{position:sticky;top:0;z-index:5;background:var(--white);border-bottom:1px solid var(--line)}
+nav{max-width:1000px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.logo{font-weight:800;text-decoration:none;font-size:1.05rem}
+.logo span{color:var(--blue)}
+nav ul{display:flex;gap:18px;list-style:none;flex-wrap:wrap;font-size:.95rem}
+nav ul a{text-decoration:none;font-weight:500;color:var(--muted)}
+nav ul a:hover{color:var(--blue)}
+.wrap{max-width:1000px;margin:0 auto;padding:60px 20px}
+.hero{background:var(--ink);color:#fff}
+.hero .wrap{display:grid;gap:32px;grid-template-columns:1.2fr 1fr;align-items:center}
+h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;font-weight:800;margin-bottom:16px}
+h2{font-size:clamp(1.6rem,4.5vw,2.1rem);line-height:1.2;font-weight:800;margin-bottom:8px}
+h3{font-size:1.1rem;font-weight:700;margin-bottom:4px}
+.sub{color:var(--muted);max-width:36em;margin-bottom:28px}
+.hero p{color:#b9c8d9;max-width:30em;margin-bottom:24px}
+.btn{display:inline-block;background:var(--blue);color:#fff;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:700}
+.btn:hover{background:#4a72f0}
+.stack{background:#1a3650;border-radius:12px;padding:8px 20px}
+.stack div{padding:14px 0;border-bottom:1px solid #2c4a67}
+.stack div:last-child{border:0}
+.stack b{display:block}
+.stack span{color:#b9c8d9;font-size:.92rem}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--white);border-left:5px solid var(--blue);border-radius:6px;padding:20px 22px}
+.card p{color:var(--muted)}
+.price{margin-top:10px;font-weight:700;color:var(--blue)}
+.band{background:var(--sky)}
+.band .card{border-left-color:var(--ink)}
+.list{display:grid;gap:10px}
+.list div{background:var(--white);padding:14px 18px;border-radius:6px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.list span{color:var(--muted)}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:10px 22px}
+dt{font-weight:700}
+dd{color:var(--muted)}
+.form{background:var(--ink);color:#fff;border-radius:12px;padding:22px;display:grid;gap:8px;margin-top:28px;max-width:560px}
+.form label{font-weight:700}
+.form input,.form textarea{font:inherit;width:100%;padding:12px 14px;border-radius:8px;border:1px solid #2c4a67;background:#1a3650;color:#fff;margin-bottom:6px}
+.form ::placeholder{color:#8fa5bb}
+.form input:focus-visible,.form textarea:focus-visible{outline:3px solid #f5b921;outline-offset:2px}
+.form button{font:inherit;font-weight:700;background:#f5b921;color:var(--ink);border:0;border-radius:8px;padding:13px;margin-top:6px;cursor:pointer}
+#status{min-height:1.4em;font-weight:500;color:#f5b921}
+.form button:hover{background:#ffc93d}
+#notifConfig{background:#f5b921;color:#10263a;text-align:center;padding:10px 16px;font-weight:700;font-size:.92rem}
+footer{background:var(--ink);color:#b9c8d9;text-align:center;padding:22px 20px;font-size:.9rem}
+@media (max-width:720px){.hero .wrap{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="notifConfig" hidden>Pengiriman pesan belum diatur. Buka file config.js lalu isi GOOGLE_SCRIPT_URL.</div>
+<header>
+  <nav aria-label="Navigasi utama">
+    <a class="logo" href="#beranda">Maju<span>Bersama</span></a>
+    <ul>
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#layanan">Layanan</a></li>
+      <li><a href="#keunggulan">Keunggulan</a></li>
+      <li><a href="#tim">Tim</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<section id="beranda" class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Solusi teknologi untuk bisnis yang ingin maju.</h1>
+      <p>PT Maju Bersama membantu usaha kecil hingga menengah punya website dan aplikasi yang rapi, cepat, dan mudah dikelola.</p>
+      <a class="btn" href="#layanan">Lihat layanan</a>
+    </div>
+    <div class="stack" aria-label="Yang kami kerjakan">
+      <div><b>Website perusahaan</b><span>Tampil profesional di mana saja</span></div>
+      <div><b>Aplikasi mobile</b><span>Android dan iOS</span></div>
+      <div><b>Pendampingan teknis</b><span>Dari rencana sampai rilis</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="tentang">
+  <div class="wrap">
+    <h2>Tentang perusahaan</h2>
+    <p class="sub">Didirikan pada tahun 2015 sebagai penyedia solusi teknologi di Jawa Barat.</p>
+    <div class="grid">
+      <div class="card"><h3>Visi</h3><p>Menjadi perusahaan teknologi terpercaya di Indonesia.</p></div>
+      <div class="card"><h3>Misi</h3><p>Memberikan layanan berkualitas dan inovatif untuk pelanggan.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="layanan" class="band">
+  <div class="wrap">
+    <h2>Layanan</h2>
+    <p class="sub">Harga awal, final menyesuaikan kebutuhan proyek.</p>
+    <div class="grid" id="daftarLayanan">
+      <article class="card"><h3>Pembuatan Website</h3><p>Jasa pembuatan website perusahaan.</p><p class="price">Mulai Rp5.000.000</p></article>
+      <article class="card"><h3>Aplikasi Mobile</h3><p>Jasa pembuatan aplikasi Android dan iOS.</p><p class="price">Mulai Rp15.000.000</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="keunggulan">
+  <div class="wrap">
+    <h2>Keunggulan kami</h2>
+    <p class="sub">Tiga hal yang membuat klien kembali bekerja sama.</p>
+    <div class="grid">
+      <div class="card"><h3>Pengerjaan tepat waktu</h3><p>Jadwal jelas dan kabar kemajuan rutin.</p></div>
+      <div class="card"><h3>Mudah dikelola</h3><p>Hasil akhir bisa dipakai tim Anda sendiri.</p></div>
+      <div class="card"><h3>Dukungan purna jual</h3><p>Kami tetap membantu setelah proyek rilis.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="klien" class="band">
+  <div class="wrap">
+    <h2>Klien dan penghargaan</h2>
+    <p class="sub">Beberapa mitra yang pernah bekerja sama dengan kami.</p>
+    <div class="list" id="daftarKlien">
+      <div><b>CV Sinar Jaya</b><span>Perdagangan, sejak 2020</span></div>
+      <div><b>PT Nusantara Abadi</b><span>Logistik, sejak 2022</span></div>
+      <div><b>Best Startup Lokal</b><span>Asosiasi UMKM Jawa Barat, 2021</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="tim">
+  <div class="wrap">
+    <h2>Tim kami</h2>
+    <p class="sub">Orang-orang yang mengerjakan proyek Anda.</p>
+    <div class="grid" id="daftarTim">
+      <div class="card"><h3>Budi Santoso</h3><p>Direktur Utama</p></div>
+      <div class="card"><h3>Siti Aminah</h3><p>Manajer Marketing</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="kontak" class="band">
+  <div class="wrap">
+    <h2>Kontak</h2>
+    <p class="sub">Ceritakan kebutuhan Anda, kami balas secepatnya.</p>
+    <dl>
+      <dt>Alamat</dt><dd>Jl. Merdeka No. 10, Sukabumi, Jawa Barat</dd>
+      <dt>Telepon</dt><dd>0266-123456</dd>
+      <dt>Email</dt><dd>info@majubersama.co.id</dd>
+      <dt>Website</dt><dd>www.majubersama.co.id</dd>
+    </dl>
+    <form class="form" id="formPesan">
+      <label for="nama">Nama</label>
+      <input id="nama" name="nama" type="text" placeholder="Nama lengkap" maxlength="100" required>
+      <label for="kontak">Email / Kontak</label>
+      <input id="kontak" name="kontak" type="text" placeholder="nama@email.com atau no. WA" maxlength="100" required>
+      <label for="pesan">Pesan</label>
+      <textarea id="pesan" name="pesan" rows="4" placeholder="Contoh: saya ingin dibuatkan website untuk toko saya" required></textarea>
+      <button type="submit">Kirim Pesan</button>
+      <p id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 PT Maju Bersama. Semua hak dilindungi.</footer>
+<script src="config.js"></script>
+<script>
+(function () {
+  "use strict";
+
+  // Semua pengaturan ada di config.js
+  var gSiap = typeof GOOGLE_SCRIPT_URL === "string" &&
+    GOOGLE_SCRIPT_URL.indexOf("https://script.google.com/") === 0;
+  var dbSiap = typeof SUPABASE_URL === "string" && typeof SUPABASE_ANON_KEY === "string" &&
+    SUPABASE_URL.indexOf("https://") === 0 && SUPABASE_URL.indexOf("PROJECT_ID") === -1 &&
+    SUPABASE_ANON_KEY.indexOf("ISI_ANON") === -1 && SUPABASE_ANON_KEY.length > 20;
+  var base = dbSiap ? SUPABASE_URL.replace(/\/+$/, "") + "/rest/v1/" : "";
+  var statusEl = document.getElementById("status");
+  document.getElementById("notifConfig").hidden = gSiap;
+
+  // ---------- Supabase (opsional) ----------
+  function headers(extra) {
+    var h = { apikey: SUPABASE_ANON_KEY };
+    if (SUPABASE_ANON_KEY.indexOf("eyJ") === 0) h.Authorization = "Bearer " + SUPABASE_ANON_KEY;
+    for (var k in extra) h[k] = extra[k];
+    return h;
+  }
+  async function api(path, opt) {
+    var r = await fetch(base + path, opt);
+    if (!r.ok) {
+      var m = String(r.status);
+      try { var j = await r.json(); m = (j.message || m) + (j.hint ? " (" + j.hint + ")" : ""); } catch (_) {}
+      throw new Error(m);
+    }
+    return r.status === 201 || r.status === 204 ? null : r.json();
+  }
+
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text !== undefined && text !== null) n.textContent = text;
+    return n;
+  }
+  function isi(id, nodes) {
+    var c = document.getElementById(id);
+    if (nodes.length) c.replaceChildren.apply(c, nodes);
+  }
+  function kartu(judul, baris, harga) {
+    var c = el("article", "card");
+    c.append(el("h3", "", judul));
+    if (baris) c.append(el("p", "", baris));
+    if (harga) c.append(el("p", "price", harga));
+    return c;
+  }
+  function baris(judul, ket) {
+    var d = el("div");
+    d.append(el("b", "", judul), el("span", "", ket));
+    return d;
+  }
+
+  // ---------- Kirim pesan ke Gmail (Google Apps Script) ----------
+  function jelaskan(err) {
+    if (err instanceof TypeError)
+      return "Tidak bisa terhubung ke Google. Cek GOOGLE_SCRIPT_URL di config.js dan koneksi internet.";
+    return "Gagal mengirim: " + err.message;
+  }
+
+  document.getElementById("formPesan").addEventListener("submit", async function (e) {
+    e.preventDefault();
+    var form = this;
+    if (!gSiap) { statusEl.textContent = "Pengiriman belum diatur. Isi GOOGLE_SCRIPT_URL di config.js."; return; }
+    var data = {
+      nama: document.getElementById("nama").value.trim(),
+      kontak: document.getElementById("kontak").value.trim(),
+      pesan: document.getElementById("pesan").value.trim()
+    };
+    var tombol = form.querySelector("button");
+    tombol.disabled = true;
+    statusEl.textContent = "Mengirim...";
+    try {
+      var r = await fetch(GOOGLE_SCRIPT_URL, { method: "POST", body: new URLSearchParams(data) });
+      var j = null;
+      try { j = await r.json(); } catch (_) {}
+      if (!r.ok) throw new Error("HTTP " + r.status + ". Cek lagi GOOGLE_SCRIPT_URL.");
+      if (!j) throw new Error("Balasan Google tidak dikenali. Pastikan deployment diatur 'Who has access: Anyone'.");
+      if (j.ok !== true) throw new Error(j.error || "ditolak oleh script.");
+      // Salinan ke database Supabase (jika sudah diisi), tidak mengubah hasil pengiriman
+      if (dbSiap) {
+        api("pesan", {
+          method: "POST",
+          headers: headers({ "Content-Type": "application/json", Prefer: "return=minimal" }),
+          body: JSON.stringify({ nama: data.nama, kontak: data.kontak, isi_pesan: data.pesan })
+        }).catch(function (err) { console.error("Simpan ke Supabase gagal:", err); });
+      }
+      form.reset();
+      statusEl.textContent = "Pesan terkirim. Terima kasih!";
+    } catch (err) {
+      console.error("Kirim pesan gagal:", err);
+      statusEl.textContent = jelaskan(err);
+    } finally {
+      tombol.disabled = false;
+    }
+  });
+
+  // ---------- Data layanan/tim dari Supabase (opsional) ----------
+  async function ambil(tabel, urut) {
+    try { return await api(tabel + "?select=*&order=" + urut, { headers: headers() }); }
+    catch (err) { console.error("Gagal memuat " + tabel + ":", err); return null; }
+  }
+  async function muatData() {
+    if (!dbSiap) return;
+    var hasil = await Promise.all([
+      ambil("produk", "id_produk"), ambil("karyawan", "id_karyawan"),
+      ambil("klien", "id_klien"), ambil("penghargaan", "id_penghargaan")
+    ]);
+    var rupiah = new Intl.NumberFormat("id-ID");
+    if (hasil[0]) isi("daftarLayanan", hasil[0].map(function (p) {
+      return kartu(p.nama_produk, p.deskripsi, p.harga != null ? "Mulai Rp" + rupiah.format(p.harga) : "");
+    }));
+    if (hasil[1]) isi("daftarTim", hasil[1].map(function (t) { return kartu(t.nama, t.jabatan); }));
+    var daftar = [];
+    if (hasil[2]) hasil[2].forEach(function (k) { daftar.push(baris(k.nama_klien, k.bidang + ", sejak " + k.tahun_kerjasama)); });
+    if (hasil[3]) hasil[3].forEach(function (p) { daftar.push(baris(p.nama_penghargaan, p.penyelenggara + ", " + p.tahun)); });
+    isi("daftarKlien", daftar);
+  }
+  muatData();
+})();
+</script>
+</body>
+</html>

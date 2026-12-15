@@ -158,8 +158,8 @@ footer{background:var(--ink);color:#b9c8d9;text-align:center;padding:22px 20px;f
     <p class="sub">Ceritakan kebutuhan Anda, kami balas secepatnya.</p>
     <dl>
       <dt>Alamat</dt><dd>Jl. Merdeka No. 10, Sukabumi, Jawa Barat</dd>
-      <dt>Telepon</dt><dd>0266-123456</dd>
-      <dt>Email</dt><dd>info@majubersama.co.id</dd>
+      <dt>Telepon</dt><dd>088994470162</dd>
+      <dt>Email</dt><dd>ahmadroblox90@gmail.com</dd>
       <dt>Website</dt><dd>www.majubersama.co.id</dd>
     </dl>
     <form class="form" id="formPesan">
@@ -186,8 +186,8 @@ footer{background:var(--ink);color:#b9c8d9;text-align:center;padding:22px 20px;f
   var gSiap = typeof GOOGLE_SCRIPT_URL === "string" &&
     GOOGLE_SCRIPT_URL.indexOf("https://script.google.com/") === 0;
   var dbSiap = typeof SUPABASE_URL === "string" && typeof SUPABASE_ANON_KEY === "string" &&
-    SUPABASE_URL.indexOf("https://") === 0 && SUPABASE_URL.indexOf("PROJECT_ID") === -1 &&
-    SUPABASE_ANON_KEY.indexOf("ISI_ANON") === -1 && SUPABASE_ANON_KEY.length > 20;
+    SUPABASE_URL.indexOf("https://lebcmlpmhimantiqrkrt.supabase.co/rest/v1/") === 0 && SUPABASE_URL.indexOf("https://lebcmlpmhimantiqrkrt.supabase.co") === -1 &&
+    SUPABASE_ANON_KEY.indexOf("sb_publishable_jzukKXrWSGl-E6OXhqtCfA_9eTLajLN") === -1 && SUPABASE_ANON_KEY.length > 20;
   var base = dbSiap ? SUPABASE_URL.replace(/\/+$/, "") + "/rest/v1/" : "";
   var statusEl = document.getElementById("status");
   document.getElementById("notifConfig").hidden = gSiap;
@@ -195,7 +195,7 @@ footer{background:var(--ink);color:#b9c8d9;text-align:center;padding:22px 20px;f
   // ---------- Supabase (opsional) ----------
   function headers(extra) {
     var h = { apikey: SUPABASE_ANON_KEY };
-    if (SUPABASE_ANON_KEY.indexOf("eyJ") === 0) h.Authorization = "Bearer " + SUPABASE_ANON_KEY;
+    if (SUPABASE_ANON_KEY.indexOf("sb_publishable_jzukKXrWSGl-E6OXhqtCfA_9eTLajLN") === 0) h.Authorization = "Bearer " + SUPABASE_ANON_KEY;
     for (var k in extra) h[k] = extra[k];
     return h;
   }
